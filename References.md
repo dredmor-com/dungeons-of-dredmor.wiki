@@ -9,7 +9,6 @@ Here are plenty of references on how others have modded the game and what's curr
 - [Room System Reference](Room-System-Reference)
 - [Skill System Reference](Skill-System-Reference)
 - [Spell System Reference](Spell-System-Reference)
-- Template System Reference (Not Done)
 - Text System Reference (Not Done)
 
 **Specific Reference**
