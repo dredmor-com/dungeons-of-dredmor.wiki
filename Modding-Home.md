@@ -1,6 +1,9 @@
-Welcome to the Dungeons of Dredmor Modding Wiki! Please select a destination.
+# Welcome to the Dungeons of Dredmor Modding Wiki! Please select a destination.
 
-1. [Main Page](Main-Page): Contains a small summary on how the Wiki is organized.
-2. [Tutorials](Tutorials): Contains links to all things tutorial-related on modding.
-3. [Reference Material](References): Contains code and sources for further reading.
-4. [Mod Tools](Tools): Software tools that a modder can use for proper modding.
+This Wiki is organized into 3 major sections. 
+
+[Tutorials](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Tutorials) contains annotated examples of mods for rooms, skills and items. 
+
+[Reference Material](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Reference) contains lists of all the possible code that you can use to create unique spell effects items or scripted room systems
+
+[Mod Tools](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Tools) contains information about standalone programs or modes within Dredmor that can help with creation of your own mods.
