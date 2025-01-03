@@ -1,12 +1,12 @@
 **Debug Mode** is a way to run the game which shows you a console window that contains debugging information. That is, text about the game statte and what is occurring behind the scenes. One can utilize the console display to easily read damage modifiers and actions to help in the balancing of one's mod. In addition, debug mode enables keyboard shortcuts to instantly level up your character, reveal the entire map, change floors up and down, or give yourself free items. These tools can drastically speed up mod testing.
 
-1. [Configuring Debug Mode](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#configuring-debug-mode)<br/>
-1.1. [Using Steam](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#using-steam)<br/>
-1.2. [Using a Shortcut in Windows](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#using-a-shortcut-in-windows)<br/>
-1.3. [Using Terminal on a Mac](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#using-terminal-on-a-mac)
-2. [Advice to Fully Utilize Debug Mode](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#advice-to-fully-utilizing-debug-mode)
-3. [Debug Keyboard Commands](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#debug-keyboard-commands)
-4. [Debug Mode Commands](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Debug-Mode#debug-mode-commands)
+1. [Configuring Debug Mode](Debug-Mode#configuring-debug-mode)<br/>
+1.1. [Using Steam](Debug-Mode#using-steam)<br/>
+1.2. [Using a Shortcut in Windows](Debug-Mode#using-a-shortcut-in-windows)<br/>
+1.3. [Using Terminal on a Mac](Debug-Mode#using-terminal-on-a-mac)
+2. [Advice to Fully Utilize Debug Mode](Debug-Mode#advice-to-fully-utilizing-debug-mode)
+3. [Debug Keyboard Commands](Debug-Mode#debug-keyboard-commands)
+4. [Debug Mode Commands](Debug-Mode#debug-mode-commands)
 
 ## Configuring Debug Mode
 There are multiple ways to launch the game in debug mode. The simples two are: editing the Steam launch options, or using a shortcut.

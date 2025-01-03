@@ -1,10 +1,10 @@
 Dredmor's XML modding is inconsistent code-wise. The following gotchas will help you debug your code without extensive testing.
 
-1. [Gotchas](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Modding-Gotchas#gotchas)<br/>
-1.1. [Dungeon Levels](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Modding-Gotchas#dungeon-levels)<br/>
-1.2. [Item Levels](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Modding-Gotchas#item-levels)<br/>
-1.3. [Percent, Percentage or Amount?](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Modding-Gotchas#percent-percentage-or-amount)<br/>
-1.4. [Skill Levels](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Modding-Gotchas#skill-levels)
+1. [Gotchas](Modding-Gotchas#gotchas)<br/>
+1.1. [Dungeon Levels](Modding-Gotchas#dungeon-levels)<br/>
+1.2. [Item Levels](Modding-Gotchas#item-levels)<br/>
+1.3. [Percent, Percentage or Amount?](Modding-Gotchas#percent-percentage-or-amount)<br/>
+1.4. [Skill Levels](Modding-Gotchas#skill-levels)
 
 ## Gotchas
 ### Dungeon Levels

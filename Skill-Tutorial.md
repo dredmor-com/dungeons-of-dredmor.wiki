@@ -1,10 +1,10 @@
 Skill mods are the most common kind of mod. Adding a skill mod to the game can vastly change the gameplay experience, so it's important to keep in mind that skills sit on a finer balance point than other moddable items.
-1. [Basic Setup](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial#basic-setup)
-2. [Blank Template](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial#blank-template)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial#see-also)
+1. [Basic Setup](Skill-Tutorial#basic-setup)
+2. [Blank Template](Skill-Tutorial#blank-template)
+3. [See Also](Skill-Tutorial#see-also)
 
 ## Basic Setup
-You'll need, as a minimum, a [proper directory](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod) and three XML files: [mod.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/The-mod.xml-File), skillDB.xml and [spellDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial). This tutorial will revolve around the 'skillDB.xml' file, so if you need prior setup, you can use the links provided.
+You'll need, as a minimum, a [proper directory](How-to-start-creating-a-mod) and three XML files: [mod.xml](The-mod.xml-File), skillDB.xml and [spellDB.xml](Spell-Tutorial). This tutorial will revolve around the 'skillDB.xml' file, so if you need prior setup, you can use the links provided.
 
 'skillDB.xml' is where the game determines which abilities are from what skill trees, and the order in which they're acquired. Yours should look something like this:
 ```
@@ -108,7 +108,7 @@ This might be a lot to digest, so we should split it up.
     <li>Rogues get HP, Dodge, EDR, Counter, Sneak, Critical and Haywire quickly.</li>
     <li>Wizards obtain Mana, Magic Power, Block, Sneak, Haywire and Resist quickly.</li>
    </ul>
-  You can get a complete breakdown of stats per level type <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Levelling">here</a>.</td>
+  You can get a complete breakdown of stats per level type <a href="Levelling">here</a>.</td>
  </tr>
  <tr>
   <td>description="..."</td>
@@ -117,7 +117,7 @@ This might be a lot to digest, so we should split it up.
  <tr>
   <td>art</td>
   <td>icon="..."</td>
-  <td>This is the art file for your mod. It <i>must</i> be a 64x64 RGB PNG file (more information about RGB vs indexed PNGs <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/XML-Spriting">here</a>).</td>
+  <td>This is the art file for your mod. It <i>must</i> be a 64x64 RGB PNG file (more information about RGB vs indexed PNGs <a href="XML-Spriting">here</a>).</td>
  </tr>
  <tr>
   <td rowspan="5">loadout</td>
@@ -187,12 +187,12 @@ This might be a lot to digest, so we should split it up.
  <tr>
   <td>description</td>
   <td>text="..."</td>
-  <td>The description of the skill, which appears on the mouseover text. It differs from what appears on the ability bar, which is taken from <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial">spellDB.xml</a>.</td>
+  <td>The description of the skill, which appears on the mouseover text. It differs from what appears on the ability bar, which is taken from <a href="Spell-Tutorial">spellDB.xml</a>.</td>
  </tr>
  <tr>
   <td rowspan="2">primarybuff</td>
   <td>id="2"</td>
-  <td rowspan="2">A constant passive <b>buff</b> to a <b><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics">primary stat</a></b> that this ability gives. It can be positive or negative. In this case, we're reducing P. Stat ID 2 (Nimbleness) by 2 points.</td>
+  <td rowspan="2">A constant passive <b>buff</b> to a <b><a href="Player-Statistics#primary-statistics">primary stat</a></b> that this ability gives. It can be positive or negative. In this case, we're reducing P. Stat ID 2 (Nimbleness) by 2 points.</td>
  </tr>
  <tr>
   <td>amount="-2"</td>
@@ -200,7 +200,7 @@ This might be a lot to digest, so we should split it up.
  <tr>
   <td rowspan="2">secondarybuff</td>
   <td>id="0"</td>
-  <td rowspan="2">A constant passive <b>buff</b> to a <b><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats">secondary stat</a></b> that this ability gives. It can be positive or negative. In this case, we're increasing S. Stat ID 0 (Max HP) by 1 point.</td>
+  <td rowspan="2">A constant passive <b>buff</b> to a <b><a href="Player-Statistics#secondary-stats">secondary stat</a></b> that this ability gives. It can be positive or negative. In this case, we're increasing S. Stat ID 0 (Max HP) by 1 point.</td>
  </tr>
  <tr>
   <td>amount="1"</td>
@@ -208,17 +208,17 @@ This might be a lot to digest, so we should split it up.
  <tr>
   <td>resistbuff</td>
   <td>existential="3"</td>
-  <td>A constant passive <b>buff</b> to a <b><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">resistance</a></b> that this ability gives. It can be positive or negative. In this case, we're increasing Existential Resistance by 3 points.</td>
+  <td>A constant passive <b>buff</b> to a <b><a href="Damage-Types">resistance</a></b> that this ability gives. It can be positive or negative. In this case, we're increasing Existential Resistance by 3 points.</td>
  </tr>
  <tr>
   <td>damagebuff</td>
   <td>conflagratory="1"</td>
-  <td>A constant passive <b>buff</b> to a <b><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">damage type</a></b> that this ability gives. It can be positive or negative. In this case, we're increasing Conflagratory Damage by 1 point.</td>
+  <td>A constant passive <b>buff</b> to a <b><a href="Damage-Types">damage type</a></b> that this ability gives. It can be positive or negative. In this case, we're increasing Conflagratory Damage by 1 point.</td>
  </tr>
  <tr>
   <td rowspan="2">targetHitEffectBuff</td>
   <td>percentage="20"</td>
-  <td rowspan="2">This is a passive ability that will activate 20% of the time when you strike an opponent. The spell will determine targeting and resulting effect. 'name' must match the name of a spell in a <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial">spellDB</a>, either the game's or a mod's, maybe yours.</td>
+  <td rowspan="2">This is a passive ability that will activate 20% of the time when you strike an opponent. The spell will determine targeting and resulting effect. 'name' must match the name of a spell in a <a href="Spell-Tutorial">spellDB</a>, either the game's or a mod's, maybe yours.</td>
  </tr>
  <tr>
   <td>name="Midas"</td>
@@ -360,4 +360,4 @@ For those who understand how to create a skill sheet and don't want to accidenta
 ```
 
 ## See Also:
-[Skill System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-System-Reference)
+[Skill System Reference](Skill-System-Reference)

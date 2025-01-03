@@ -1,6 +1,6 @@
 This page has resources that might help you understand the crafting system of Dungeons of Dredmor. Tags and values permitted are all included here.
-1. [Recipes](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Crafting-System-Reference#recipes)
-2. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Crafting-System-Reference#see-also)
+1. [Recipes](Crafting-System-Reference#recipes)
+2. [See Also](Crafting-System-Reference#see-also)
 
 ## Recipes
 Crafting Recipes are added through the use of `<craft>` tags. The specific recipe must include ALL tags listed below.
@@ -45,7 +45,7 @@ Crafting Recipes are added through the use of `<craft>` tags. The specific recip
   <th align="center" colspan="4">&lt;tool&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#crafting-tool-tags">tag</a></td>
+  <td><a href="Item-Types#crafting-tool-tags">tag</a></td>
   <td>string</td>
   <td>The crafting station and skill used to craft this item.</td>
   <td>tag="tinkerer"</td>
@@ -62,6 +62,6 @@ Crafting Recipes are added through the use of `<craft>` tags. The specific recip
 </table>
 
 ## See Also:
-[Encrust System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Encrust-System-Reference)
+[Encrust System Reference](Encrust-System-Reference)
 
-[Recipe Tutorials](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials)
+[Recipe Tutorials](Recipe-Tutorials)

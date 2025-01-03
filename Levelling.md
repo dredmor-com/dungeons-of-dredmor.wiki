@@ -75,6 +75,6 @@ The skill you choose upon leveling up determines your character's stat growth. S
 Secondary Stats include the adjustments given by the primary stat increases.
 
 ## See Also:
-[Skill System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-System-Reference)
+[Skill System Reference](Skill-System-Reference)
 
-[Statistics](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics)
+[Statistics](Player-Statistics)

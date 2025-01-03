@@ -119,8 +119,8 @@ In this page, all of the available spell types are described. You can use these 
 </table>
 
 ## See Also:
-[Spell Effects](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Effects)
+[Spell Effects](Spell-Effects)
 
-[Spell System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-System-Reference)
+[Spell System Reference](Spell-System-Reference)
 
-[Templates](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates)
+[Templates](Templates)

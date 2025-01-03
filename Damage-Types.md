@@ -1,10 +1,10 @@
 Dungeons of Dredmor has a deceptively complex damage system, handling several damage and resistance types and balancing them across several levels to always provide a wide range of challenges for the player to surpass, while also adding diversity.
 
-1. [Damage Per Floor](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#damage-per-floor)<br/>
-1.1. [Simple Table](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#simple-table)<br/>
-1.2. [Detailed Table](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#detailed-table)
-2. [Damage Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#damage-types)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#see-also)
+1. [Damage Per Floor](Damage-Types#damage-per-floor)<br/>
+1.1. [Simple Table](Damage-Types#simple-table)<br/>
+1.2. [Detailed Table](Damage-Types#detailed-table)
+2. [Damage Types](Damage-Types#damage-types)
+3. [See Also](Damage-Types#see-also)
 
 ## Damage per Floor
 ### Simple Table
@@ -1011,8 +1011,8 @@ A detailed breakdown of each damage type and how it should be used.
 </table>
 
 ## See Also:
-[List of Monsters by Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/List-of-Monsters-by-Damage)
+[List of Monsters by Damage](List-of-Monsters-by-Damage)
 
-[Item System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference)
+[Item System Reference](Item-System-Reference)
 
-[Statistics](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics)
+[Statistics](Player-Statistics)

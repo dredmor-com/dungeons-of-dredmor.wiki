@@ -1,38 +1,38 @@
 This page will inform you about the ins and outs of room creation in Dungeons of Dredmor. There's quite the amount of events, so fasten your seatbelt.
 
-1. [Basic Syntax](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#basic-syntax)<br/>
-1.1. [Room Map](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#room-map)<br/>
-1.2. [Room Flags](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#room-flags)
-2. [Room Object Records](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#room-object-records)<br/>
-2.1. [clock](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#clock)<br/>
-2.2. [customblocker](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#customblocker)<br/>
-2.3. [custombreakable](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#custombreakable)<br/>
-2.4. [customengraving](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#customengraving)<br/>
-2.5. [element](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#element)<br/>
-2.6. [horde](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#horde)<br/>
-2.7. [lever](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#lever)<br/>
-2.8. [loot](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#loot)<br/>
-2.9. [monster](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#monster)<br/>
-2.10. [pedestal](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#pedestal)<br/>
-2.11. [trap](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#trap)
-3. [Room Script Conditions](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#room-script-conditions)<br/>
-3.1. [activated](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#activated)<br/>
-3.2. [activated_changed](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#activated_changed)<br/>
-3.3. [at](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#at)<br/>
-3.4. [entered](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#entered)<br/>
-3.5. [event](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#event)<br/>
-3.6. [exited](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#exited)<br/>
-3.7. [isalive](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#isalive)<br/>
-3.8. [isdead](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#isdead)<br/>
-3.9. [started](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#started)<br/>
-3.10. [stopped](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#)
-4. [Room Script Actions](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#room-script-actions)<br/>
-4.1. [create](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#create)<br/>
-4.2. [move](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#move)<br/>
-4.3. [remove](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#remove)<br/>
-4.4. [set](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#set)<br/>
-4.5. [spell](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#spell)<br/>
-4.6. [trigger](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#trigger)
+1. [Basic Syntax](Room-System-Reference#basic-syntax)<br/>
+1.1. [Room Map](Room-System-Reference#room-map)<br/>
+1.2. [Room Flags](Room-System-Reference#room-flags)
+2. [Room Object Records](Room-System-Reference#room-object-records)<br/>
+2.1. [clock](Room-System-Reference#clock)<br/>
+2.2. [customblocker](Room-System-Reference#customblocker)<br/>
+2.3. [custombreakable](Room-System-Reference#custombreakable)<br/>
+2.4. [customengraving](Room-System-Reference#customengraving)<br/>
+2.5. [element](Room-System-Reference#element)<br/>
+2.6. [horde](Room-System-Reference#horde)<br/>
+2.7. [lever](Room-System-Reference#lever)<br/>
+2.8. [loot](Room-System-Reference#loot)<br/>
+2.9. [monster](Room-System-Reference#monster)<br/>
+2.10. [pedestal](Room-System-Reference#pedestal)<br/>
+2.11. [trap](Room-System-Reference#trap)
+3. [Room Script Conditions](Room-System-Reference#room-script-conditions)<br/>
+3.1. [activated](Room-System-Reference#activated)<br/>
+3.2. [activated_changed](Room-System-Reference#activated_changed)<br/>
+3.3. [at](Room-System-Reference#at)<br/>
+3.4. [entered](Room-System-Reference#entered)<br/>
+3.5. [event](Room-System-Reference#event)<br/>
+3.6. [exited](Room-System-Reference#exited)<br/>
+3.7. [isalive](Room-System-Reference#isalive)<br/>
+3.8. [isdead](Room-System-Reference#isdead)<br/>
+3.9. [started](Room-System-Reference#started)<br/>
+3.10. [stopped](Room-System-Reference#)
+4. [Room Script Actions](Room-System-Reference#room-script-actions)<br/>
+4.1. [create](Room-System-Reference#create)<br/>
+4.2. [move](Room-System-Reference#move)<br/>
+4.3. [remove](Room-System-Reference#remove)<br/>
+4.4. [set](Room-System-Reference#set)<br/>
+4.5. [spell](Room-System-Reference#spell)<br/>
+4.6. [trigger](Room-System-Reference#trigger)
 
 ## Basic Syntax
 All rooms start with an entry similar to this:
@@ -712,9 +712,9 @@ You must define via script what the lever does. This is _not_ how the game makes
   <td>the number of loot to create.</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#loot-types">type</a></td>
+  <td><a href="Item-Types#loot-types">type</a></td>
   <td>string</td>
-  <td>the type of loot to create. A list of valid types can be found on <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#loot-types">Item Types: Loot Types</a>.</td>
+  <td>the type of loot to create. A list of valid types can be found on <a href="Item-Types#loot-types">Item Types: Loot Types</a>.</td>
  </tr>
  <tr>
   <td>subtype</td>

@@ -1,7 +1,7 @@
 This page will explain the system behind the Monster tag and its different components.
-1. [Monster Tag](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-System-Reference#monster-tag)
-2. [Notes](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-System-Reference#notes)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-System-Reference#see-also)
+1. [Monster Tag](Monster-System-Reference#monster-tag)
+2. [Notes](Monster-System-Reference#notes)
+3. [See Also](Monster-System-Reference#see-also)
 
 ## Monster Tag
 
@@ -94,7 +94,7 @@ This page will explain the system behind the Monster tag and its different compo
  <tr>
   <td>horde</td>
   <td>boolean</td>
-  <td>Whether this monster can show up in a <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#horde">horde object record</a>.</td>
+  <td>Whether this monster can show up in a <a href="Room-System-Reference#horde">horde object record</a>.</td>
   <td>horde="0"</td>
  </tr>
  <tr>
@@ -123,7 +123,7 @@ This page will explain the system behind the Monster tag and its different compo
  </tr>
  <tr>
   <td>taxa</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>The taxa of the monster. This can also be a custom taxa like <a href="https://archive-community.dredmor.com/threads/sneaky-modding-tricks.3389/#post-37066">Avatar</a>.</td>
   <td>taxa="animal"</td>
  </tr>
@@ -323,37 +323,37 @@ This page will explain the system behind the Monster tag and its different compo
  </tr>
  <tr>
   <td>attack</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">sfx</a></td>
+  <td><a href="Sound-Effects">sfx</a></td>
   <td>soundfx.xml name for the attack sound effect.</td>
   <td>attack="agar_attack"</td>
  </tr>
  <tr>
   <td>hit</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">sfx</a></td>
+  <td><a href="Sound-Effects">sfx</a></td>
   <td>Same as above, but for getting hit.</td>
   <td>hit="agar_damage"</td>
  </tr>
  <tr>
   <td>die</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">sfx</a></td>
+  <td><a href="Sound-Effects">sfx</a></td>
   <td>Same as above, but for death.</td>
   <td>die="agar_die"</td>
  </tr>
  <tr>
   <td>spell</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">sfx</a></td>
+  <td><a href="Sound-Effects">sfx</a></td>
   <td>Same as above, but for spell casts.</td>
   <td>spell="agar_cast"</td>
  </tr>
  <tr>
   <td>dig_in</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">sfx</a></td>
+  <td><a href="Sound-Effects">sfx</a></td>
   <td>Same as above, but when a monster burrows.</td>
   <td>dig_in="diggle_digs_in"</td>
  </tr>
  <tr>
   <td>dig_out</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">sfx</a></td>
+  <td><a href="Sound-Effects">sfx</a></td>
   <td>Same as above, but when a monster resurfaces.</td>
   <td>dig_out="diggle_digs_out"</td>
  </tr>
@@ -495,7 +495,7 @@ This page will explain the system behind the Monster tag and its different compo
  <tr>
   <td>zomby</td>
   <td>boolean</td>
-  <td>Whether this monster is a zomby, used to target Zomby's with the target_zombie <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Types">spell type</a>.</td>
+  <td>Whether this monster is a zomby, used to target Zomby's with the target_zombie <a href="Spell-Types">spell type</a>.</td>
   <td>zomby="1"</td>
  </tr>
  <tr>
@@ -524,7 +524,7 @@ This page will explain the system behind the Monster tag and its different compo
  </tr>
  <tr>
   <td>type</td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types">item type</a></td>
+  <td><a href="Item-Types">item type</a></td>
   <td>The item type this monster could drop on death.</td>
   <td>type="artifact"</td>
  </tr>
@@ -538,7 +538,7 @@ This page will explain the system behind the Monster tag and its different compo
   <th align="center" colspan="4">&lt;damage&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">damagetype</a></td>
+  <td><a href="Damage-Types">damagetype</a></td>
   <td>value</td>
   <td>Function unknown...</td>
   <td>crushing="1"</td>
@@ -547,7 +547,7 @@ This page will explain the system behind the Monster tag and its different compo
   <th align="center" colspan="4">&lt;resistances&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">damagetype</a></td>
+  <td><a href="Damage-Types">damagetype</a></td>
   <td>value</td>
   <td>The monster's resistance to certain damagetypes.</td>
   <td>acidic="3"</td>
@@ -699,6 +699,6 @@ This page will explain the system behind the Monster tag and its different compo
 4. The `<damage>` and `<resistances>` tags work exactly like `<damagebuff>` and `<resistbuff>`.
 
 ## See Also:
-[Taxa](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa))
+[Taxa](Enemy-Types-(Taxa))
 
-[Sound Effects](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects)
+[Sound Effects](Sound-Effects)

@@ -1975,4 +1975,4 @@ Sorting by **WAV file path** shows you synonymous **Script names** for each soun
 </table>
 
 ## See Also:
-[Monster System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-System-Reference)
+[Monster System Reference](Monster-System-Reference)

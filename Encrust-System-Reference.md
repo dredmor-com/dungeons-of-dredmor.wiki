@@ -1,10 +1,10 @@
 This page will teach you some of the particularities around the encrusting system. Encrusts are similar to craft recipes, with some added complexity added to them.
-1. [Encrusts](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Encrust-System-Reference#encrusts)
-2. [Unstable Effects](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Encrust-System-Reference#unstable-effects)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Encrust-System-Reference#see-also)
+1. [Encrusts](Encrust-System-Reference#encrusts)
+2. [Unstable Effects](Encrust-System-Reference#unstable-effects)
+3. [See Also](Encrust-System-Reference#see-also)
 
 ## Encrusts
-Encrusting recipes are added through use of the `<encrust>` tags. Please note that you can use most to all of the [Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs) in the recipes, too.
+Encrusting recipes are added through use of the `<encrust>` tags. Please note that you can use most to all of the [Buffs](Buffs) in the recipes, too.
 <table>
  <tr>
   <th align="center" colspan="4">&lt;encrust&gt;</th>
@@ -40,7 +40,7 @@ Encrusting recipes are added through use of the `<encrust>` tags. Please note th
   <th align="center" colspan="4">&lt;tool&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#crafting-tool-tags">tag</a></td>
+  <td><a href="Item-Types#crafting-tool-tags">tag</a></td>
   <td>string</td>
   <td>The crafting station and skill used to craft this item.</td>
   <td>tag="tinkerer"</td>
@@ -49,7 +49,7 @@ Encrusting recipes are added through use of the `<encrust>` tags. Please note th
   <th align="center" colspan="4">&lt;slot&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types">type</a></td>
+  <td><a href="Item-Types">type</a></td>
   <td>string</td>
   <td>The type of item this encrust can be used on. Multiple slots can be added to make an encrust available for multiple item types.</td>
   <td>type="weapon"</td>
@@ -125,6 +125,6 @@ The 'instability' tag previously explained, and as seen in the [Instability] pag
 </table>
 
 ## See Also:
-[Craft System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Crafting-System-Reference)
+[Craft System Reference](Crafting-System-Reference)
 
-[Recipe Tutorials](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials)
+[Recipe Tutorials](Recipe-Tutorials)

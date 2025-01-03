@@ -1093,4 +1093,4 @@ This is an extensive list of all the monsters you can find in the base game and 
 </table>
 
 ## See Also:
-[Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types)
+[Damage](Damage-Types)

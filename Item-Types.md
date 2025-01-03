@@ -1,12 +1,12 @@
 These are the available item types for use within other tags as needed. It's most likely that you've been directed here from another page.
 
-1. [Skill-gained Item Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#skill-gained-item-types)
-2. [Armour Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#armour-types)
-3. [Weapon Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#weapon-types)
-4. [Encrust Slot Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#encrust-slot-types)
-5. [Crafting Tool Tags](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#crafting-tool-tags)
-6. [Loot Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#loot-types)
-7. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#see-also)
+1. [Skill-gained Item Types](Item-Types#skill-gained-item-types)
+2. [Armour Types](Item-Types#armour-types)
+3. [Weapon Types](Item-Types#weapon-types)
+4. [Encrust Slot Types](Item-Types#encrust-slot-types)
+5. [Crafting Tool Tags](Item-Types#crafting-tool-tags)
+6. [Loot Types](Item-Types#loot-types)
+7. [See Also](Item-Types#see-also)
 
 ## Skill-gained Item Types
 NOTE: The type doesn't have to match the subtype! This means you can spawn with eatable armours or wearable mushrooms!
@@ -186,7 +186,7 @@ NOTE: The type doesn't have to match the subtype! This means you can spawn with 
   <td>Any crossbow</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#armour-types">armour type</a></td>
+  <td><a href="Item-Types#armour-types">armour type</a></td>
   <td>A specific armour type</td>
  </tr>
 </table>
@@ -292,6 +292,6 @@ NOTE: The type doesn't have to match the subtype! This means you can spawn with 
 </table>
 
 ## See Also:
-[Item Tutorial](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial)
+[Item Tutorial](Item-Creation-Tutorial)
 
-[Item System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference)
+[Item System Reference](Item-System-Reference)

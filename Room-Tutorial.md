@@ -1,15 +1,15 @@
-Here, you will learn about the basics of making rooms in Dungeons of Dredmor. As always, remember that the minimum setup is necessary for testing and seeing your changes: [proper directory structure](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod) and [minimal mod information](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/The-mod.xml-File).
+Here, you will learn about the basics of making rooms in Dungeons of Dredmor. As always, remember that the minimum setup is necessary for testing and seeing your changes: [proper directory structure](How-to-start-creating-a-mod) and [minimal mod information](The-mod.xml-File).
 
-1. [So You Want to Make a Custom Room?](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#so-you-want-to-make-a-custom-room)<br/>
-1.1. [Testing a Room](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#testing-a-room)
-2. [Basic Room 1: Floor Plans and Syntax](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#basic-room-1-floor-plans-and-syntax)
-3. [Basic Room 2: Breakable Walls, Blocker and Item Placement](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#basic-room-2-breakable-walls-blocker-and-item-placement)<br/>
-3.1. [Breakable Walls](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#breakable-walls)<br/>
-3.2. [Loot Tags](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#loot-tags)<br/>
-3.3. [Custom Blockers](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial#custom-blockers)
+1. [So You Want to Make a Custom Room?](Room-Tutorial#so-you-want-to-make-a-custom-room)<br/>
+1.1. [Testing a Room](Room-Tutorial#testing-a-room)
+2. [Basic Room 1: Floor Plans and Syntax](Room-Tutorial#basic-room-1-floor-plans-and-syntax)
+3. [Basic Room 2: Breakable Walls, Blocker and Item Placement](Room-Tutorial#basic-room-2-breakable-walls-blocker-and-item-placement)<br/>
+3.1. [Breakable Walls](Room-Tutorial#breakable-walls)<br/>
+3.2. [Loot Tags](Room-Tutorial#loot-tags)<br/>
+3.3. [Custom Blockers](Room-Tutorial#custom-blockers)
 
 ## So You Want to Make a Custom Room?
-Below are two examples about how to use the information on the [Room System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference) page to create custom rooms which will spawn within the game.
+Below are two examples about how to use the information on the [Room System Reference](Room-System-Reference) page to create custom rooms which will spawn within the game.
 
 ### Testing a Room
 To test a specific room, add a 'rooms.xml' file in your mod and boot the game with the argument: `-debug-flag -testroom "[Room Name]" -x [X Position] -y [Y Position]`. When you're using Steam, right click Dungeons of Dredmor, select Properties>General>Set Launch Options..., and paste the above code. Lastly, make sure you've activated your mod in the launcher, that [Room Name] exists in _any_ rooms.xml and that you can spawn at [X Position][Y Position].
@@ -30,7 +30,7 @@ The next one is a very basic room implementation.
     <flags minLevel="0" maxLevel="1"/>
 </room>
 ```
-The intent with the design of the room system was to make a representation in `fixed width text` as close to how the room would actually look as possible. Going through the symbols quickly using the [Room System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference), you can see that:
+The intent with the design of the room system was to make a representation in `fixed width text` as close to how the room would actually look as possible. Going through the symbols quickly using the [Room System Reference](Room-System-Reference), you can see that:
 - The # symbols are walls.
 - The `D` and `d` are doors, vertical and horizontal, respectively.
 - The @ is a random "blocker". A blocker is somethiung like a candlestick, a rock or any other piece of debris that restricts movement through this space.
@@ -79,7 +79,7 @@ The Magic Library is one of the rooms that exists within the core game. It's ver
 First, notice that the room itself is a bit different. There's a 4 in the top left corner and below, some `!` symbols. The 4 is a reference location, most easily described as a standard floor tile that can be used as a location for things sich as `customblocker` objects. The `!` symbols are breakable walls. The intent here, of course, being that, by breaking the walls, you may access whatever is hidden at space 4. Below the `<flags>` tag, we see a `<loot>` tag which references location 4 for placing a wand.
 
 ### Loot Tags
-Loot tags can be placed anywhere within a room entry below `<room...>` and above `</room>`, and require either a reference location with `at` or the desired X and Y locations of the object, as mentioned in the [loot](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#loot) section of the [Room System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference). There are additional attributes that may be set within the loot tag, such as the type or the percentage chance that they will appear.
+Loot tags can be placed anywhere within a room entry below `<room...>` and above `</room>`, and require either a reference location with `at` or the desired X and Y locations of the object, as mentioned in the [loot](Room-System-Reference#loot) section of the [Room System Reference](Room-System-Reference). There are additional attributes that may be set within the loot tag, such as the type or the percentage chance that they will appear.
 
 There are two loot tags in this room. The first, just below the room layout, describes the placement of a wand and uses the `at` tag to define its location, in this case, at position 4 of the layout. The other loot tag is second from the bottom and uses the alternative method of defining its location: definition of `x` and `y` coordinates. Referencing the X and Y position should be considered the default mechanism for placement, whereas the `at` variables like `4` are used as shorthand whenever it's simpler.
 

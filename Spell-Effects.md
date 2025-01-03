@@ -91,8 +91,8 @@ Spell effects are effects of spell in the spellDB.xml file. A spell effect is ad
   <td>Deals an amount of damage to the target.</td>
   <td>
    <ul>
-    <li><i><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">type</a></i>: the name and amount of a specific damage type</li>
-    <li><i><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">type</a>F</i>: the name and factor to multiply by some stat to apply bonus damage. Said stats can be defined by either of these:
+    <li><i><a href="Damage-Types">type</a></i>: the name and amount of a specific damage type</li>
+    <li><i><a href="Damage-Types">type</a>F</i>: the name and factor to multiply by some stat to apply bonus damage. Said stats can be defined by either of these:
      <ul>
       <li><i>primaryScale</i>: when present, uses the ID of a primary stat for calculation.</li>
       <li><i>secondaryScale</i>: when present, uses the ID of a secondary stat for calculation.</li>
@@ -134,8 +134,8 @@ Spell effects are effects of spell in the spellDB.xml file. A spell effect is ad
   <td>Acts exactly like damage but heals the caster for the total amount of damage dealt.</td>
   <td>
    <ul>
-    <li><i><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">type</a></i>: the name and amount of a specific damagetype</li>
-    <li><i><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">type</a>F</i>: The name and factor to multiply with Magic Power to calculate bonus damage</li>
+    <li><i><a href="Damage-Types">type</a></i>: the name and amount of a specific damagetype</li>
+    <li><i><a href="Damage-Types">type</a>F</i>: The name and factor to multiply with Magic Power to calculate bonus damage</li>
     <li><i>affectsCaster</i>: if 0, the effect will not affect the caster, if 1, it will affect them. 0 by default.</li>
     <li><i>midas</i>: creates zorkmids with an amount equal to the amount of damage dealt times the "midas scalar" tweak</li>
    </ul>
@@ -435,6 +435,6 @@ Spell effects are effects of spell in the spellDB.xml file. A spell effect is ad
 </table>
 
 ## See Also
-[Spell Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Types)
+[Spell Types](Spell-Types)
 
-[Templates](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates)
+[Templates](Templates)

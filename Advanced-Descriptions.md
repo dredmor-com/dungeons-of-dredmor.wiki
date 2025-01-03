@@ -1,7 +1,7 @@
 Sometimes, in-game descriptions aren't what they seem. Perhaps this can help you make better, more colorful descriptions.
 
-1. [HTML Encoding](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Advanced-Descriptions#html-encoding)
-2. [File Encoding](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Advanced-Descriptions#file-encoding)
+1. [HTML Encoding](Advanced-Descriptions#html-encoding)
+2. [File Encoding](Advanced-Descriptions#file-encoding)
 
 ## HTML Encoding
 Making flavour text can be very cruel and unforgiving.

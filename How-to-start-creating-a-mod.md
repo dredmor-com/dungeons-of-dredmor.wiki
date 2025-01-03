@@ -1,11 +1,11 @@
 Mods are modifications to Dungeons of Dredmor created by the player community. There's a number of things that every mod requires.
 
-1. [Directory Structure](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#directory-structure)
-2. [Files](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#files)<br/>
-2.1. [XML](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#xml)<br/>
-2.2. [Sprites](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#sprites)<br/>
-2.3. [Animations](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#animations)<br/>
-2.4. [SoundFX](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#soundfx)
+1. [Directory Structure](How-to-start-creating-a-mod#directory-structure)
+2. [Files](How-to-start-creating-a-mod#files)<br/>
+2.1. [XML](How-to-start-creating-a-mod#xml)<br/>
+2.2. [Sprites](How-to-start-creating-a-mod#sprites)<br/>
+2.3. [Animations](How-to-start-creating-a-mod#animations)<br/>
+2.4. [SoundFX](How-to-start-creating-a-mod#soundfx)
 
 ## Directory Structure
 All files should be placed in the "Gaslamp Gamesothers Games\Dungeons of Dredmor\mods" directory, which depends on the operative system being used:
@@ -26,14 +26,14 @@ Inside this directory, you can create a new directory with the name of your mod.
 
 ## Files
 ### XML
-Dungeons of Dredmor mods are created by using E**x**tensible **M**arkup **L**anguage (XML) files. These all go in the "\mod" directory of your mod's folder. This directory _**must**_ contain a file called "[mod.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/The-mod.xml-File)". The presence of this file alone makes a mod "valid", but it wouldn't do much except annoy anyone that expects it to do something. :)<br/>
+Dungeons of Dredmor mods are created by using E**x**tensible **M**arkup **L**anguage (XML) files. These all go in the "\mod" directory of your mod's folder. This directory _**must**_ contain a file called "[mod.xml](The-mod.xml-File)". The presence of this file alone makes a mod "valid", but it wouldn't do much except annoy anyone that expects it to do something. :)<br/>
 Apart from this file, there's a number of other XML files that you might wish to add on the \mod directory. These are, in alphabetical order:
 
-[itemDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial) - For the items you wish to add<br/>
-[monDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-Tutorial) - For the monsters and their routines<br/>
-[rooms.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-Tutorial) - For the patterns of your custom rooms<br/>
-[skillDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial) - For the skills and how they evolve<br/>
-[spellDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial) - For the spells that players and monsters can use
+[itemDB.xml](Item-Creation-Tutorial) - For the items you wish to add<br/>
+[monDB.xml](Monster-Tutorial) - For the monsters and their routines<br/>
+[rooms.xml](Room-Tutorial) - For the patterns of your custom rooms<br/>
+[skillDB.xml](Skill-Tutorial) - For the skills and how they evolve<br/>
+[spellDB.xml](Spell-Tutorial) - For the spells that players and monsters can use
 
 The links above contain additional information about formatting and how to build them.
 

@@ -1,5 +1,5 @@
 ## First things first...
-[As mentioned](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#xml), for a mod to be considered "valid", it needs a mod.xml file with properly structured information about the mod. This includes mods that contain items, skills, rooms, monsters or a combination of these and more.
+[As mentioned](How-to-start-creating-a-mod#xml), for a mod to be considered "valid", it needs a mod.xml file with properly structured information about the mod. This includes mods that contain items, skills, rooms, monsters or a combination of these and more.
 ### Structure and Description
 In most cases, your mod.xml file should look like this:<br/>
 ```

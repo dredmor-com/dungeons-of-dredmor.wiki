@@ -1,17 +1,17 @@
 ⁠⁠Here, you'll be taught to create any item you might want to introduce in your mod. Let's get started!
 
-1. [Setting your mod up](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#setting-your-mod-up)
-2. [Food and Drink](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#food-and-drink)
-3. [Weapons](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#weapons)
-4. [Armour](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#armour)
-5. [Bolts and Thrown Weaponry](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#bolts-and-thrown-weaponry)
-6. [Potions](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#potions)
-7. [Traps](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#traps)
-8. [Crafting Materials](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#crafting-materials)
-9. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#see-also)
+1. [Setting your mod up](Item-Creation-Tutorial#setting-your-mod-up)
+2. [Food and Drink](Item-Creation-Tutorial#food-and-drink)
+3. [Weapons](Item-Creation-Tutorial#weapons)
+4. [Armour](Item-Creation-Tutorial#armour)
+5. [Bolts and Thrown Weaponry](Item-Creation-Tutorial#bolts-and-thrown-weaponry)
+6. [Potions](Item-Creation-Tutorial#potions)
+7. [Traps](Item-Creation-Tutorial#traps)
+8. [Crafting Materials](Item-Creation-Tutorial#crafting-materials)
+9. [See Also](Item-Creation-Tutorial#see-also)
 
 ## Setting your mod up
-Before anything, you'll need a [proper directory structure](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#directory-structure) prepared and a valid [mod.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/The-mod.xml-File) file built. You can follow those links if you need to set this up.
+Before anything, you'll need a [proper directory structure](How-to-start-creating-a-mod#directory-structure) prepared and a valid [mod.xml](The-mod.xml-File) file built. You can follow those links if you need to set this up.
 
 Otherwise, you'll now need to make a file named 'itemDB.xml' in the 'mod' directory. When you start to edit it, make sure it starts with `<itemDB>` and ends with `</itemDB>`, or your mother will be very disappointed. You can then start to add more **items** to the file. According to the XML Prophecy, each item starts with `<item>` and ends with `</item>`.
 
@@ -69,7 +69,7 @@ For starters, we can begin with Food and Booze. The following is an implementati
  </tr>
  <tr>
   <td>effect="Lingering Weakness"</td>
-  <td><b><i>OPTIONAL!</i></b> When this item is used, the spell Lingering Weakness is cast on the user. More about spells on the <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial">Spell Tutorial</a>.</td>
+  <td><b><i>OPTIONAL!</i></b> When this item is used, the spell Lingering Weakness is cast on the user. More about spells on the <a href="Spell-Tutorial">Spell Tutorial</a>.</td>
  </tr>
  <tr>
   <td>description</td>
@@ -98,7 +98,7 @@ Weapons have some more tags pertaining to their weapon-ness. Let's see the Axeta
  <tr>
   <td rowspan="2">item</td>
   <td>type="1"</td>
-  <td>The type of weapon. Read more about it <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#weapon-types">here</a>.</td>
+  <td>The type of weapon. Read more about it <a href="Item-Types#weapon-types">here</a>.</td>
  </tr>
  <tr>
   <td>artifact="1"</td>
@@ -117,7 +117,7 @@ Weapons have some more tags pertaining to their weapon-ness. Let's see the Axeta
  <tr>
   <td rowspan="2">targetHitEffectBuff</td>
   <td>percentage="20"</td>
-  <td rowspan="2">This tag is <b><i>OPTIONAL!</i></b> When you hit a target, you'll get a bonus effect. In particular, when this weapon hits, it has a 20% chance to cast the Rockburst spell on the target. More information on the <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial">Skill</a> and <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial">Spell</a> tutorials.</td>
+  <td rowspan="2">This tag is <b><i>OPTIONAL!</i></b> When you hit a target, you'll get a bonus effect. In particular, when this weapon hits, it has a 20% chance to cast the Rockburst spell on the target. More information on the <a href="Skill-Tutorial">Skill</a> and <a href="Spell-Tutorial">Spell</a> tutorials.</td>
  </tr>
  <tr>
   <td>effect="Rockburst"</td>
@@ -241,7 +241,7 @@ Potions are almost identical to food and booze, only with the `<potion>` tag ins
  <tr>
   <td>potion</td>
   <td>spell="Medium Regen"</td>
-  <td>This potion casts the spell "Medium Regen" on the target when used. Read more on the <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial">Spell Tutorial</a>.</td>
+  <td>This potion casts the spell "Medium Regen" on the target when used. Read more on the <a href="Spell-Tutorial">Spell Tutorial</a>.</td>
  </tr>
 </table>
 
@@ -277,7 +277,7 @@ Traps are the only items that do anything when stepped on, and the only ones tha
  </tr>
  <tr>
   <td>casts="Makeshift Bomb Center"</td>
-  <td>This spell is casted when the trap is triggered. As always, more info at the <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial">Spell Tutorial</a>.</td>
+  <td>This spell is casted when the trap is triggered. As always, more info at the <a href="Spell-Tutorial">Spell Tutorial</a>.</td>
  </tr>
  <tr>
   <td>level="1"</td>
@@ -298,7 +298,7 @@ Traps are the only items that do anything when stepped on, and the only ones tha
 </table>
 
 ## Crafting Materials
-The simplest items in the game, by structure. Keep in mind they won't do much until added to '[craftDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Crafting-Recipes)' as well.
+The simplest items in the game, by structure. Keep in mind they won't do much until added to '[craftDB.xml](Crafting-Recipes)' as well.
 ```
 <item name="Zinc Ingot" iconFile="items/ingot_zinc.png" alchemical="1" craftoutput="1">
     <price amount="90"/>
@@ -322,4 +322,4 @@ The simplest items in the game, by structure. Keep in mind they won't do much un
 </table>
 
 ## See Also:
-[Item System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference)
+[Item System Reference](Item-System-Reference)

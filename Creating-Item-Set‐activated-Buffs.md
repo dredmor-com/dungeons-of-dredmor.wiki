@@ -1,9 +1,9 @@
 This page will teach you how to create items that activate a set buff or effect. This is deceptively tedious and difficult the more of them you make, though.
 
-1. [Item Sets of 2](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Creating-Item-Set%E2%80%90activated-Buffs#item-sets-of-2)
-2. [Item Sets of 3 (2 mini sets)](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Creating-Item-Set%E2%80%90activated-Buffs#item-sets-of-3-2-mini-sets)
-3. [Item Sets of 3 (Full Set)](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Creating-Item-Set%E2%80%90activated-Buffs#item-sets-of-3-full-set)
-4. [Note to keep you sane](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Creating-Item-Set%E2%80%90activated-Buffs#note-to-keep-you-sane)
+1. [Item Sets of 2](Creating-Item-Set%E2%80%90activated-Buffs#item-sets-of-2)
+2. [Item Sets of 3 (2 mini sets)](Creating-Item-Set%E2%80%90activated-Buffs#item-sets-of-3-2-mini-sets)
+3. [Item Sets of 3 (Full Set)](Creating-Item-Set%E2%80%90activated-Buffs#item-sets-of-3-full-set)
+4. [Note to keep you sane](Creating-Item-Set%E2%80%90activated-Buffs#note-to-keep-you-sane)
 
 ## Item Sets of 2
 You begin with creating items. Every one of these will have the same kind of trigger - either one that works when you hit something (targetHitEffectBuff), or when you are hit (playerHitEffectBuff). This looks like:

@@ -652,6 +652,6 @@ Class:
 </table>
 
 ## See Also:
-[Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types)
+[Damage](Damage-Types)
 
-[Statistics](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics)
+[Statistics](Player-Statistics)

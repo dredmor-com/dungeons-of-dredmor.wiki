@@ -1,15 +1,15 @@
 This page displays tags and attributes related to buffs and how to use them.
 
-1. [Attack Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#attack-buffs)<br/>
-1.1. [Hit Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#hit-buffs)<br/>
-1.2. [Kill Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#kill-buffs)
-2. [Stat Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#stat-buffs)<br/>
-2.1. [Primary Buff](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#primary-buff)<br/>
-2.2. [Secondary Buff](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#secondary-buff)<br/>
-2.3. [Resist Buff](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#resist-buff)<br/>
-2.4. [Damage Buff](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#damage-buff)
-3. [The Rest](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#the-rest)
-4. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#see-also)
+1. [Attack Buffs](Buffs#attack-buffs)<br/>
+1.1. [Hit Buffs](Buffs#hit-buffs)<br/>
+1.2. [Kill Buffs](Buffs#kill-buffs)
+2. [Stat Buffs](Buffs#stat-buffs)<br/>
+2.1. [Primary Buff](Buffs#primary-buff)<br/>
+2.2. [Secondary Buff](Buffs#secondary-buff)<br/>
+2.3. [Resist Buff](Buffs#resist-buff)<br/>
+2.4. [Damage Buff](Buffs#damage-buff)
+3. [The Rest](Buffs#the-rest)
+4. [See Also](Buffs#see-also)
 
 ## Attack Buffs
 
@@ -44,7 +44,7 @@ Hit buffs are cast upon hitting an enemy or getting hit. You can change the name
   <td>after="1"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>string</td>
   <td>What kind of enemies are affected by this targetHitEffectBuff.</td>
   <td>taxa="Animal"</td>
@@ -77,7 +77,7 @@ Hit buffs are cast upon hitting an enemy or getting hit. You can change the name
   <td>after="1"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>string</td>
   <td>What kind of enemies will trigger this spell upon hitting you.</td>
   <td>taxa="Other"</td>
@@ -115,7 +115,7 @@ Kill buffs are cast on enemy kill and playerkill.
   <td>after="1"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>string</td>
   <td>What kind of enemy will trigger the buff.</td>
   <td>taxa="Animal"</td>
@@ -125,7 +125,7 @@ Kill buffs are cast on enemy kill and playerkill.
 ## Stat Buffs
 
 ### Primary Buff
-Primary buffs alter the player's [primary stats](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics).
+Primary buffs alter the player's [primary stats](Player-Statistics#primary-statistics).
 <table>
  <tr>
   <th align="center" colspan="4">&lt;primaryBuff&gt;</th>
@@ -137,7 +137,7 @@ Primary buffs alter the player's [primary stats](https://github.com/dredmor-com/
   <th align="center">Example</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics">id</a></td>
+  <td><a href="Player-Statistics#primary-statistics">id</a></td>
   <td>0 - 5</td>
   <td>The primary stat changed</td>
   <td>id="2"</td>
@@ -151,7 +151,7 @@ Primary buffs alter the player's [primary stats](https://github.com/dredmor-com/
 </table>
 
 ### Secondary Buff
-Secondary buffs alter the player's [secondary stats](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats).
+Secondary buffs alter the player's [secondary stats](Player-Statistics#secondary-stats).
 <table>
  <tr>
   <th align="center" colspan="4">&lt;secondaryBuff&gt;</th>
@@ -163,7 +163,7 @@ Secondary buffs alter the player's [secondary stats](https://github.com/dredmor-
   <th align="center">Example</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats">id</a></td>
+  <td><a href="Player-Statistics#secondary-stats">id</a></td>
   <td>0 - 23</td>
   <td>The secondary stat changed</td>
   <td>id="14"</td>
@@ -188,7 +188,7 @@ Secondary buffs alter the player's [secondary stats](https://github.com/dredmor-
   <th align="center">Example</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#damage-per-floor">damagetype</a></td>
+  <td><a href="Damage-Types#damage-per-floor">damagetype</a></td>
   <td>value</td>
   <td>How much the damage resistance will increase/decrease from the damagetype chosen.</td>
   <td>toxic="-14"</td>
@@ -207,7 +207,7 @@ Secondary buffs alter the player's [secondary stats](https://github.com/dredmor-
   <th align="center">Example</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types#damage-per-floor">damagetype</a></td>
+  <td><a href="Damage-Types#damage-per-floor">damagetype</a></td>
   <td>value</td>
   <td>How much the damage will increase/decrease from the damagetype chosen.</td>
   <td>conflagratory="4"</td>
@@ -294,10 +294,10 @@ The other buffs only use 'percentage' and 'name', which respond to the percentag
 (compatibility with items not tested)
 
 ## See Also:
-[Skill System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-System-Reference)
+[Skill System Reference](Skill-System-Reference)
 
-[Item System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference)
+[Item System Reference](Item-System-Reference)
 
-[Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types)
+[Damage](Damage-Types)
 
-[Statistics](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics)
+[Statistics](Player-Statistics)

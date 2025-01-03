@@ -1,16 +1,16 @@
 In this tutorial, you'll be taught how to make the 'craftDB.xml' file, which tells the game what new recipes to add onto the available crafting stations, what is needed to output a certain item and how much skill a character needs to perform the crafting. This also applies to Encrusting, a way to upgrade your equipment _at a risk_.
-1. [Crafting Recipes](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#crafting-recipes)<br/>
-1.1. [Simple Recipes](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#simple-recipes)<br/>
-1.2. [Multiple Outputs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#multiple-outputs)<br/>
-1.3.[Syntax](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#syntax)
-2. [Encrusting Recipes](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#encrusting-recipes)<br/>
-2.1. [Simple Encrusting](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#simple-encrusting)<br/>
-2.2. [Adding Powers](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#adding-powers)<br/>
-2.3. [Adding Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#adding-buffs)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#see-also)
+1. [Crafting Recipes](Recipe-Tutorials#crafting-recipes)<br/>
+1.1. [Simple Recipes](Recipe-Tutorials#simple-recipes)<br/>
+1.2. [Multiple Outputs](Recipe-Tutorials#multiple-outputs)<br/>
+1.3.[Syntax](Recipe-Tutorials#syntax)
+2. [Encrusting Recipes](Recipe-Tutorials#encrusting-recipes)<br/>
+2.1. [Simple Encrusting](Recipe-Tutorials#simple-encrusting)<br/>
+2.2. [Adding Powers](Recipe-Tutorials#adding-powers)<br/>
+2.3. [Adding Buffs](Recipe-Tutorials#adding-buffs)
+3. [See Also](Recipe-Tutorials#see-also)
 
 ## Crafting Recipes
-After making a valid mod setup, both a [directory](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#directory-structure) and [basic mod data](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/The-mod.xml-File#structure-and-description), you'll perhaps want to add new crafting recipes for the game. If so, you can begin by creating a file named 'craftDB.xml' on your mod folder. When editing, make sure it starts with `<⁠craftDB>` and ends with `<⁠/craftDB>`, or the mod community might never see you back alive.
+After making a valid mod setup, both a [directory](How-to-start-creating-a-mod#directory-structure) and [basic mod data](The-mod.xml-File#structure-and-description), you'll perhaps want to add new crafting recipes for the game. If so, you can begin by creating a file named 'craftDB.xml' on your mod folder. When editing, make sure it starts with `<⁠craftDB>` and ends with `<⁠/craftDB>`, or the mod community might never see you back alive.
 
 ### Simple Recipes
 In the game's XML files, recipes look like this:
@@ -97,11 +97,11 @@ Here, we shall explain how different tags and attributes work on a crafting reci
  </tr>
  <tr>
   <td>name="Tesla's Bolt"</td>
-  <td>The name of the output, this is, what the recipe is for. This should exist in an <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#setting-your-mod-up">itemDB.xml</a> either in the base game or in a mod.</td>
+  <td>The name of the output, this is, what the recipe is for. This should exist in an <a href="Item-Creation-Tutorial#setting-your-mod-up">itemDB.xml</a> either in the base game or in a mod.</td>
  </tr>
  <tr>
   <td>amount="1"</td>
-  <td>For stackable crafs like <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#bolts-and-thrown-weaponry">bolts and thrown weapons</a>, this gives the quantity output for a given set of ingredients.</td>
+  <td>For stackable crafs like <a href="Item-Creation-Tutorial#bolts-and-thrown-weaponry">bolts and thrown weapons</a>, this gives the quantity output for a given set of ingredients.</td>
  </tr>
  <tr>
   <td>tool</td>
@@ -139,7 +139,7 @@ If you possess Dungeons of Dredmor's third expansion pack, the Conquest of the W
 ```
 
 ### Simple Encrusting
-Following the same setup from [Crafting Recipes](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#crafting-recipes), you can also create a file named 'encrustDB.xml' in your mod folder. It should start with `<encrustDB>` and end with `</encrustDB>`, lest your mod highly probably explodes your computer, and your neighbor's, for good measure.
+Following the same setup from [Crafting Recipes](Recipe-Tutorials#crafting-recipes), you can also create a file named 'encrustDB.xml' in your mod folder. It should start with `<encrustDB>` and end with `</encrustDB>`, lest your mod highly probably explodes your computer, and your neighbor's, for good measure.
 
 Once this is done, every encrust needs to be sorrounded by the `<encrust>` tags, as above. Next up, some details:
 <table>
@@ -173,7 +173,7 @@ Once this is done, every encrust needs to be sorrounded by the `<encrust>` tags,
  </tr>
  <tr>
   <td><code>&lt;power name="Thaumite Infection" chance="0.10"/&gt;</code></td>
-  <td>Power tags are reserved for <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial#weapons">weapons and crossbows</a>, along with any buffs. The <b>chance</b> argument indicates the chance that this item uses an especified power, in this case, 0.10 or 10%. More details <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Recipe-Tutorials#adding-powers">below</a>.</td>
+  <td>Power tags are reserved for <a href="Item-Creation-Tutorial#weapons">weapons and crossbows</a>, along with any buffs. The <b>chance</b> argument indicates the chance that this item uses an especified power, in this case, 0.10 or 10%. More details <a href="Recipe-Tutorials#adding-powers">below</a>.</td>
  </tr>
  <tr>
   <td><code>&lt;encrustwith name="wickedly gleaming barbs"/&gt;</code></td>
@@ -181,7 +181,7 @@ Once this is done, every encrust needs to be sorrounded by the `<encrust>` tags,
  </tr>
  <tr>
   <td><code>&lt;instability amount="10"/&gt;</code></td>
-  <td>Finally, this is how much Instability is added to the item when this recipe is used.For more on instability and how it works, check out <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Encrusting-Instability">the Instability mechanic</a>.</td>
+  <td>Finally, this is how much Instability is added to the item when this recipe is used.For more on instability and how it works, check out <a href="Encrusting-Instability">the Instability mechanic</a>.</td>
  </tr>
 </table>
 
@@ -190,13 +190,13 @@ Encrusts wouldn't be much good without effects! Here's what you can add with an 
 
 `<power name="Thaumite Infection" chance="0.10"/>`
 
-Powers only apply to Melee Weapons and Crossbows. The **name** attribute must be the name of a power listed in [itemDB.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial), either in the game's files, an existing mod or your own. The **chance** attribute must be a number between 0 and 1, which is multiplied by 100 to get a concrete percentage, which is the chance this power has to be activated upon attacking a foe.
+Powers only apply to Melee Weapons and Crossbows. The **name** attribute must be the name of a power listed in [itemDB.xml](Item-Creation-Tutorial), either in the game's files, an existing mod or your own. The **chance** attribute must be a number between 0 and 1, which is multiplied by 100 to get a concrete percentage, which is the chance this power has to be activated upon attacking a foe.
 
 In 'itemDB.xml', power tags look like this:
 
 `<power name="Thaumite Infection" description="infects your enemies with ravenous thaumites." spell="Thaumite Infection"/>`
 
-The **name** attribute must match the name provided in the encrusting recipe. The **description** attribute will be added to the weapon's description text. Finally, the **spell** attribute will cast the given spell when the weapon procs, and must point to a spell entry in 'spellDB.xml'. You may use an existing spell or one of your own. See the [Spell Tutorial](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial) for more information.
+The **name** attribute must match the name provided in the encrusting recipe. The **description** attribute will be added to the weapon's description text. Finally, the **spell** attribute will cast the given spell when the weapon procs, and must point to a spell entry in 'spellDB.xml'. You may use an existing spell or one of your own. See the [Spell Tutorial](Spell-Tutorial) for more information.
 
 ### Adding Buffs
 You'll usually be adding buffs to your encrust, no matter what the item is. The buff tags will add stats to the item that will get added to (or substracted from) the item's base stats when encrusted.
@@ -208,7 +208,7 @@ The four possible buffs are **&lt;primarybuff&gt;** for the six primary stats, *
 <damagebuff acidic="3" putrefying="3" /> <!-- +3 Acidic damage and +3 Putrefying damage -->
 <resistbuff existential="4" /> <!-- +4 to Existential resistance -->
 ```
-You can use as many of these as you want. See the pages on [Player Stats](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics) and [Damage Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types) for what id's and damages to use.
+You can use as many of these as you want. See the pages on [Player Stats](Player-Statistics) and [Damage Types](Damage-Types) for what id's and damages to use.
 
 ## See Also:
-[Crafting System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Crafting-System-Reference)
+[Crafting System Reference](Crafting-System-Reference)

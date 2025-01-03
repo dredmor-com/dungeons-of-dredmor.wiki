@@ -1,8 +1,8 @@
 Quest items and blockers have to be placed in **quests.xml**, between the **&lt;questDB&gt;** tags.
 
-1. [Quest Items](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Quest-System-Reference#quest-items)
-2. [Quest Blockers](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Quest-System-Reference#quest-blockers)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Quest-System-Reference#see-also)
+1. [Quest Items](Quest-System-Reference#quest-items)
+2. [Quest Blockers](Quest-System-Reference#quest-blockers)
+3. [See Also](Quest-System-Reference#see-also)
 
 ## Quest Items
 Quest items are the items you have to occasionally find and sometimes have to bring to a quest blocker.
@@ -63,6 +63,6 @@ Quest blockers are places to drop quest items off in certain quests.
 </table>
 
 ## See Also:
-[Item System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference)
+[Item System Reference](Item-System-Reference)
 
-[Room System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference) - ['element'](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Room-System-Reference#element)
+[Room System Reference](Room-System-Reference) - ['element'](Room-System-Reference#element)

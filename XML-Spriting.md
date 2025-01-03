@@ -25,4 +25,4 @@ In the case where you want to make an animation with the sprite, you can do this
 The _delay_ attribute is used to tell Dredmor how long an image is supposed to be displayed before changing to the next. Note that the time is defined in milliseconds.
 
 ## See Also:
-[Monster System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-System-Reference)
+[Monster System Reference](Monster-System-Reference)

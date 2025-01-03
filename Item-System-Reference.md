@@ -1,8 +1,8 @@
 This reference is a guideline to how the system developed around items works like. It will help you understand how tags and items interact like.
-1. [Legend](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference#legend)
-2. [Item Tag](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference#item-tag)
-3. [Power Tag](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference#power-tag)
-4. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-System-Reference#see-also)
+1. [Legend](Item-System-Reference#legend)
+2. [Item Tag](Item-System-Reference#item-tag)
+3. [Power Tag](Item-System-Reference#power-tag)
+4. [See Also](Item-System-Reference#see-also)
 
 ## Legend
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/color/food.png|alt=food]] = Food or Booze
@@ -101,7 +101,7 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types">type</a></td>
+  <td><a href="Item-Types">type</a></td>
   <td>0 - 8</td>
   <td>Weapon Type.</td>
   <td>type="0"</td>
@@ -293,7 +293,7 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">*damagetype*</a></td>
+  <td><a href="Damage-Types">*damagetype*</a></td>
   <td>string</td>
   <td>Insert a *damagetype* for the weapon to deal. Multiple damagetypes can be used.</td>
   <td>voltaic="5" blasting="3"</td>
@@ -389,7 +389,7 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types">type</a></td>
+  <td><a href="Item-Types">type</a></td>
   <td>string</td>
   <td>What bodypart the armour fits on.</td>
   <td>type="neck"</td>
@@ -410,7 +410,7 @@ This reference is a guideline to how the system developed around items works lik
   <td>randoms="1"</td>
  </tr>
  <tr>
-  <th align="center" colspan="5"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#primary-buff">&lt;primarybuff&gt;</a></th>
+  <th align="center" colspan="5"><a href="Buffs#primary-buff">&lt;primarybuff&gt;</a></th>
  </tr>
  <tr>
   <td align="center">
@@ -422,7 +422,7 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics">id</a></td>
+  <td><a href="Player-Statistics#primary-statistics">id</a></td>
   <td>0 - 5</td>
   <td>Specific primary buff change on the item</td>
   <td>id="0"</td>
@@ -443,7 +443,7 @@ This reference is a guideline to how the system developed around items works lik
   <td>amount="-3"</td>
  </tr>
  <tr>
-  <th align="center" colspan="5"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#secondary-buff">&lt;secondarybuff&gt;</a></th>
+  <th align="center" colspan="5"><a href="Buffs#secondary-buff">&lt;secondarybuff&gt;</a></th>
  </tr>
  <tr>
   <td align="center">
@@ -455,7 +455,7 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats">id</a></td>
+  <td><a href="Player-Statistics#secondary-stats">id</a></td>
   <td>0 - 23</td>
   <td>Specific secondary buff change on the item.</td>
   <td>id="12"</td>
@@ -476,7 +476,7 @@ This reference is a guideline to how the system developed around items works lik
   <td>amount="4"</td>
  </tr>
  <tr>
-  <th align="center" colspan="5"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#resist-buff">&lt;resistbuff&gt;</a></th>
+  <th align="center" colspan="5"><a href="Buffs#resist-buff">&lt;resistbuff&gt;</a></th>
  </tr>
  <tr>
   <td align="center">
@@ -488,13 +488,13 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">*damagetype*</a></td>
+  <td><a href="Damage-Types">*damagetype*</a></td>
   <td>value</td>
   <td>What damagetype the armour or weapon does or doesn't resist. Can have multiple in one tag.</td>
   <td>blasting="-4"</td>
  </tr>
  <tr>
-  <th align="center" colspan="5"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#damage-buff">&lt;damagebuff&gt;</a></th>
+  <th align="center" colspan="5"><a href="Buffs#damage-buff">&lt;damagebuff&gt;</a></th>
  </tr>
  <tr>
   <td align="center">
@@ -506,13 +506,13 @@ This reference is a guideline to how the system developed around items works lik
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/traps.png|alt=traps]]<br/>
 [[https://github.com/dredmor-com/dungeons-of-dredmor/blob/main/Icons/Item%20Types/bnw/reagent.png|alt=reagent]]
   </td>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">*damagetype*</a></td>
+  <td><a href="Damage-Types">*damagetype*</a></td>
   <td>value</td>
   <td>What damagetype the armour does or doesn't boost. Can have multiple in one tag.</td>
   <td>conflagratory="7"</td>
  </tr>
  <tr>
-  <th align="center" colspan="5"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#hit-buffs">&lt;targetHitEffectBuff&gt;</a></th>
+  <th align="center" colspan="5"><a href="Buffs#hit-buffs">&lt;targetHitEffectBuff&gt;</a></th>
  </tr>
  <tr>
   <td align="center">
@@ -545,7 +545,7 @@ This reference is a guideline to how the system developed around items works lik
   <td>name="Rockburst"</td>
  </tr>
  <tr>
-  <th align="center" colspan="5"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#hit-buffs">&lt;playerHitEffectBuff&gt;</a></th>
+  <th align="center" colspan="5"><a href="Buffs#hit-buffs">&lt;playerHitEffectBuff&gt;</a></th>
  </tr>
  <tr>
   <td align="center">
@@ -857,7 +857,7 @@ This reference is a guideline to how the system developed around items works lik
  <tr>
   <td>name</td>
   <td>string</td>
-  <td>The <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Encrust-System-Reference">power name</a> (encrustDB-xml =&gt; &lt;power name='name'&gt;) of this power</td>
+  <td>The <a href="Encrust-System-Reference">power name</a> (encrustDB-xml =&gt; &lt;power name='name'&gt;) of this power</td>
   <td>name="Rockburst"</td>
  </tr>
  <tr>
@@ -875,8 +875,8 @@ This reference is a guideline to how the system developed around items works lik
 </table>
 
 ## See Also:
-[Item Tutorial](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial)
+[Item Tutorial](Item-Creation-Tutorial)
 
-[Item Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types)
+[Item Types](Item-Types)
 
-[Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types)
+[Damage](Damage-Types)

@@ -1,8 +1,8 @@
 This page aims to explain the details behind the spell system and how to use them when analyzing code or making a mod.
 
-1. [Normal Spells](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-System-Reference#normal-spells)
-2. [Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-System-Reference#buffs)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-System-Reference#see-also)
+1. [Normal Spells](Spell-System-Reference#normal-spells)
+2. [Buffs](Spell-System-Reference#buffs)
+3. [See Also](Spell-System-Reference#see-also)
 
 ## Normal Spells
 <table>
@@ -22,7 +22,7 @@ This page aims to explain the details behind the spell system and how to use the
   <td>name="Obvious Fireball"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Types">type</a></td>
+  <td><a href="Spell-Types">type</a></td>
   <td>string</td>
   <td>What the spell targets</td>
   <td>type="missile"</td>
@@ -34,7 +34,7 @@ This page aims to explain the details behind the spell system and how to use the
   <td>icon="skills/spells/fireball32.png"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates">templateID</a></td>
+  <td><a href="Templates">templateID</a></td>
   <td>templateID</td>
   <td>What template is used for the spell's effect.</td>
   <td>templateID="30"</td>
@@ -73,7 +73,7 @@ This page aims to explain the details behind the spell system and how to use the
   <td>mincost="8"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types#weapon-types">weapon</a></td>
+  <td><a href="Item-Types#weapon-types">weapon</a></td>
   <td>value</td>
   <td>What weapontype(!) is required to continue this spell.</td>
   <td>weapon="1"</td>
@@ -88,31 +88,31 @@ This page aims to explain the details behind the spell system and how to use the
   <th align="center" colspan="4">&lt;effect&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Effects">type</a></td>
+  <td><a href="Spell-Effects">type</a></td>
   <td>string</td>
   <td>What the spell will cause on targets.</td>
   <td>type="damage"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">damagetype</a></td>
+  <td><a href="Damage-Types">damagetype</a></td>
   <td>value</td>
   <td>Each point of What damagetype this spell will cause.</td>
   <td>blasting="4"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">damagetype</a>F</td>
+  <td><a href="Damage-Types">damagetype</a>F</td>
   <td>value</td>
   <td>Each point of Magic Power will add a given amount of damage to the spell.</td>
   <td>blastingF="0.2"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics">primaryScale</a></td>
+  <td><a href="Player-Statistics#primary-statistics">primaryScale</a></td>
   <td>0 - 5</td>
   <td>What primary stat the damage will scale on.</td>
   <td>primaryScale="0"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats">secondaryScale</a></td>
+  <td><a href="Player-Statistics#secondary-stats">secondaryScale</a></td>
   <td>0 - 24</td>
   <td>What secondary stat (0 - 21) or character class (22 - 24) will the damage scale on.</td>
   <td>secondaryScale="6"</td>
@@ -452,11 +452,11 @@ Buffs can be one of many types: Infinite (e.g. stances), timed, brittle or "atta
  </tr>
 </table>
 
-Note: Any amount of [buff tags](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs) can be added inside a `<buff>`.
+Note: Any amount of [buff tags](Buffs) can be added inside a `<buff>`.
 
 ## See Also:
-[Spell Effects](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Effects)
+[Spell Effects](Spell-Effects)
 
-[Spell Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Types)
+[Spell Types](Spell-Types)
 
-[Templates](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates)
+[Templates](Templates)

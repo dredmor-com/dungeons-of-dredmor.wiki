@@ -1,8 +1,8 @@
 This contains some information about Templates and how DoD handles them. It's simpler than other sections, but still worth explaining.
 
-1. [Making Templates](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates#making-templates)
-2. [Visual Template](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates#visual-template)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates#see-also)
+1. [Making Templates](Templates#making-templates)
+2. [Visual Template](Templates#visual-template)
+3. [See Also](Templates#see-also)
 
 ## Making Templates
 To create your own templates, you'll have to add a file called **manTemplateDB.xml** to your mod folder. The file has to start with **&lt;templateDB&gt;** and end with **&lt;/templateDB&gt;**.
@@ -34,8 +34,8 @@ If you want a tile to be affected by your template, add an `@` on that tile. The
 Image created by: ***Rarefied Horse Meat***
 
 ## See Also
-[Spell System Reference](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-System-Reference)
+[Spell System Reference](Spell-System-Reference)
 
-[Spell Types](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Types)
+[Spell Types](Spell-Types)
 
-[Spell Effects](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Effects)
+[Spell Effects](Spell-Effects)

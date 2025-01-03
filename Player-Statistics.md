@@ -1,11 +1,11 @@
 This page contains information regarding statistics and how they're calculated. This is important to balance skills and to take in mind how player characters can evolve over time.
 
-1. [Primary Statistics](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics)
-2. [Secondary Stats](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#see-also)
+1. [Primary Statistics](Player-Statistics#primary-statistics)
+2. [Secondary Stats](Player-Statistics#secondary-stats)
+3. [See Also](Player-Statistics#see-also)
 
 ## Primary Statistics
-There are six primary stats: Burliness, Sagacity, Nimbleness, Caddishness, Savvy and Stubborness. Each affects multiple [secondary stats](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats) differently, so granting bonuses or inflicting penalties to these stats should be taken into careful consideration.
+There are six primary stats: Burliness, Sagacity, Nimbleness, Caddishness, Savvy and Stubborness. Each affects multiple [secondary stats](Player-Statistics#secondary-stats) differently, so granting bonuses or inflicting penalties to these stats should be taken into careful consideration.
 <table>
  <tr>
   <th align="center">Primary Statistic</th>
@@ -402,4 +402,4 @@ There are 24 secondary statistics. Generally, it is beter to alter secondary sta
 </table>
 
 ## See Also:
-[Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types)
+[Damage](Damage-Types)

@@ -1,9 +1,9 @@
 Taxa is the notation of an enemy's "species" within the game system, for spell and skill-related purposes. The current taxa include both "conventional" or common monsters, special taxa for some entities and customs.
 
-1. [Conventional Taxa](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)#conventional-taxa)
-2. [Unconventional Taxa](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)#unconventional-taxa)
-3. [Custom Taxa](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)#custom-taxa)
-4. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)#see-also)
+1. [Conventional Taxa](Enemy-Types-(Taxa)#conventional-taxa)
+2. [Unconventional Taxa](Enemy-Types-(Taxa)#unconventional-taxa)
+3. [Custom Taxa](Enemy-Types-(Taxa)#custom-taxa)
+4. [See Also](Enemy-Types-(Taxa)#see-also)
 
 ## Conventional Taxa
 <table>
@@ -66,4 +66,4 @@ For modding purposes, you may create your own taxa, and they work as you'd expec
 The player and inanimate targets such as destructible walls match ALL Taxa, so you cannot use Taxa to prevent a spell from affecting the player.
 
 ## See Also:
-[List of Monsters by Damage](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/List-of-Monsters-by-Damage)
+[List of Monsters by Damage](List-of-Monsters-by-Damage)

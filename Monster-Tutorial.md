@@ -1,6 +1,6 @@
 The monster file is a daunting piece of code very few modders have touched, mostly because nobody can draw.
 
-As usual for the mod files, you might need some [previous setup](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod) if you haven't done so yet. Otherwise, you can start by creating a file called 'monDB.xml'. When editing it, make sure it starts with `<monDB>` and ends with `</monDB>`. Individual monsters are contained between a `<monster>...</monster>` tag pair.
+As usual for the mod files, you might need some [previous setup](How-to-start-creating-a-mod) if you haven't done so yet. Otherwise, you can start by creating a file called 'monDB.xml'. When editing it, make sure it starts with `<monDB>` and ends with `</monDB>`. Individual monsters are contained between a `<monster>...</monster>` tag pair.
 
 We'll first look at a most classical enemy, the Diggle, and some of its most common variants:
 ```
@@ -153,7 +153,7 @@ This may look sizable, so how does it work? The code for the "main" Diggle is on
     <li>down="..."</li>
    </ul>
   </td>
-  <td rowspan="3">The tags' names are pretty descriptive: These are sprites for a monster when it's idle, when it attacks and when it gets hit, along with proper orientations. We mortals can't edit SPR files, but we can achieve the same results with <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/XML-Spriting">an XML file and some PNGs</a>.</td>
+  <td rowspan="3">The tags' names are pretty descriptive: These are sprites for a monster when it's idle, when it attacks and when it gets hit, along with proper orientations. We mortals can't edit SPR files, but we can achieve the same results with <a href="XML-Spriting">an XML file and some PNGs</a>.</td>
  </tr>
  <tr>
   <td>attackSprite</td>
@@ -188,7 +188,7 @@ This may look sizable, so how does it work? The code for the "main" Diggle is on
     <li>spell="..."</li>
    </ul>
   </td>
-  <td>Set sound effects for the monster. This uses names of sound effects defined in <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Sound-Effects">soundfx.cml</a>.</td>
+  <td>Set sound effects for the monster. This uses names of sound effects defined in <a href="Sound-Effects">soundfx.cml</a>.</td>
  </tr>
  <tr>
   <td rowspan="4">ai</td>

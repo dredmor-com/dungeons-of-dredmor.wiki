@@ -1,8 +1,8 @@
 This page contains information about the whole Skill System, detailing how skills and abilities are made.
 
-1. [Skilltree](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-System-Reference#skilltree)
-2. [Skill / Ability](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-System-Reference#skill--ability)
-3. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-System-Reference#see-also)
+1. [Skilltree](Skill-System-Reference#skilltree)
+2. [Skill / Ability](Skill-System-Reference#skill--ability)
+3. [See Also](Skill-System-Reference#see-also)
 
 ## Skilltree
 The skilltree's name, subtype, achievement and description are customizable with the `<skill>` tag. The `<art>` tag is for the skilltree's image. `<loadout>` can be called multiple times to give more different items on skilltree select and gamestart.
@@ -24,7 +24,7 @@ The skilltree's name, subtype, achievement and description are customizable with
   <td>name="Swords"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Taken-Skill-ID's">id</a></td>
+  <td><a href="Taken-Skill-ID's">id</a></td>
   <td>0 - inf</td>
   <td>Unique number, usually very high to not conflict with other skills.</td>
   <td>id="738001"</td>
@@ -36,7 +36,7 @@ The skilltree's name, subtype, achievement and description are customizable with
   <td>skillName="Swords"</td>
  </tr>
  <tr>
-  <td rowspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Levelling">type</a></td>
+  <td rowspan="4"><a href="Levelling">type</a></td>
   <td>string</td>
   <td>What type of stats you earn on level up.</td>
   <td rowspan="4">type="warrior"</td>
@@ -84,7 +84,7 @@ The skilltree's name, subtype, achievement and description are customizable with
   <th align="center" colspan="4">&lt;loadout&gt;</th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Types">type</a></td>
+  <td><a href="Item-Types">type</a></td>
   <td>string</td>
   <td>Type of item you spawn with by taking this skill.</td>
   <td>type="weapon"</td>
@@ -151,7 +151,7 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>icon="skills/skill_sword.png"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Taken-Skill-ID's">skill</a></td>
+  <td><a href="Taken-Skill-ID's">skill</a></td>
   <td>0 - inf</td>
   <td>Number corresponding to the skilltree it has to be in(!!).</td>
   <td>skill="738001"</td>
@@ -220,10 +220,10 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>storetheft="1"</td>
  </tr>
  <tr>
-  <th align="center" colspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#primary-buff">&lt;primarybuff&gt;</a></th>
+  <th align="center" colspan="4"><a href="Buffs#primary-buff">&lt;primarybuff&gt;</a></th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#primary-statistics">id</a></td>
+  <td><a href="Player-Statistics#primary-statistics">id</a></td>
   <td>0 - 5</td>
   <td>The primary stat increased with choosing this skill.</td>
   <td>id="2"</td>
@@ -235,10 +235,10 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>amount="3"</td>
  </tr>
  <tr>
-  <th align="center" colspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#secondary-buff">&lt;secondarybuff&gt;</a></th>
+  <th align="center" colspan="4"><a href="Buffs#secondary-buff">&lt;secondarybuff&gt;</a></th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Player-Statistics#secondary-stats">id</a></td>
+  <td><a href="Player-Statistics#secondary-stats">id</a></td>
   <td>0 - 23</td>
   <td>The secondary stat increased with choosing it.</td>
   <td>id="14"</td>
@@ -250,16 +250,16 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>amount="12"</td>
  </tr>
  <tr>
-  <th align="center" colspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#resist-buff">&lt;resistbuff&gt;</a></th>
+  <th align="center" colspan="4"><a href="Buffs#resist-buff">&lt;resistbuff&gt;</a></th>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Damage-Types">damagetype</a></td>
+  <td><a href="Damage-Types">damagetype</a></td>
   <td>-inf - inf</td>
   <td>How much the damage will increase/decrease with the type from choosing this skill.</td>
   <td>toxic="-14"</td>
  </tr>
  <tr>
-  <th align="center" colspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#hit-buffs">&lt;targetHitEffectBuff&gt;</a></th>
+  <th align="center" colspan="4"><a href="Buffs#hit-buffs">&lt;targetHitEffectBuff&gt;</a></th>
  </tr>
  <tr>
   <td>percentage</td>
@@ -280,13 +280,13 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>after="1"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>string</td>
   <td>What kind of enemies are affected by this buff.</td>
   <td>taxa="Animal"</td>
  </tr>
  <tr>
-  <th align="center" colspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#hit-buffs">&lt;playerHitEffectBuff&gt;</a></th>
+  <th align="center" colspan="4"><a href="Buffs#hit-buffs">&lt;playerHitEffectBuff&gt;</a></th>
  </tr>
  <tr>
   <td>percentage</td>
@@ -307,7 +307,7 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>after="1"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>string</td>
   <td>What kind of enemies are affected by this buff.</td>
   <td>taxa="Animal"</td>
@@ -322,7 +322,7 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>name="Lead into Gold"</td>
  </tr>
  <tr>
-  <th align="center" colspan="4"><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Buffs#kill-buffs">&lt;targetKillBuff&gt;</a></th>
+  <th align="center" colspan="4"><a href="Buffs#kill-buffs">&lt;targetKillBuff&gt;</a></th>
  </tr>
  <tr>
   <td>percentage</td>
@@ -343,7 +343,7 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>after="1"</td>
  </tr>
  <tr>
-  <td><a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Enemy-Types-(Taxa)">taxa</a></td>
+  <td><a href="Enemy-Types-(Taxa)">taxa</a></td>
   <td>string</td>
   <td>What kind of enemies are affected by this buff.</td>
   <td>taxa="Animal"</td>
@@ -351,4 +351,4 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
 </table>
 
 ## See also:
-[Skill Tutorial](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial)
+[Skill Tutorial](Skill-Tutorial)

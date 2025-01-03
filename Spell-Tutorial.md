@@ -6,17 +6,17 @@ Spells are stored in spellDB.xml. They are actually used for several things in D
 - Sub-effects of the spells themselves
 
 Quite the handful! Because of this, the syntax for spells can be quite inconsistent at times. Let's try a few examples.
-1. [Previous Setup](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#previous-setup)
-2. [Magic Spell](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#magic-spell)
-3. [Buffs](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#buffs)
-4. [Spell Mines](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#spell-mines)
-5. [Templates](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#templates)
-6. [Cooldown Ability](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#cooldown-ability)
-7. [Monster Spells](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#monster-spells)
-8. [See Also](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Tutorial#see-also)
+1. [Previous Setup](Spell-Tutorial#previous-setup)
+2. [Magic Spell](Spell-Tutorial#magic-spell)
+3. [Buffs](Spell-Tutorial#buffs)
+4. [Spell Mines](Spell-Tutorial#spell-mines)
+5. [Templates](Spell-Tutorial#templates)
+6. [Cooldown Ability](Spell-Tutorial#cooldown-ability)
+7. [Monster Spells](Spell-Tutorial#monster-spells)
+8. [See Also](Spell-Tutorial#see-also)
 
 ## Previous Setup
-Firstly, you'll need to setup a [directory](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/How-to-start-creating-a-mod#directory-structure) and [mod.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/The-mod.xml-File#first-things-first) file. Afterwards, make a 'spellDB.xml' file. Make sure it starts with `<spellDB>` and ends with `</spellDB>`, or the XML bears will come get you. Now, you'll add one or more **spells** to this file. In keeping with the Holy Writ of XML, they each have to start with `<spell>` and end with `</spell>`. Pretty much nothing in the spells will be magically given away to your adventurer unless it's tied to an [item](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Item-Creation-Tutorial), [ability](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial) or [monster](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Monster-Tutorial), so look up those tutorials if needed.
+Firstly, you'll need to setup a [directory](How-to-start-creating-a-mod#directory-structure) and [mod.xml](The-mod.xml-File#first-things-first) file. Afterwards, make a 'spellDB.xml' file. Make sure it starts with `<spellDB>` and ends with `</spellDB>`, or the XML bears will come get you. Now, you'll add one or more **spells** to this file. In keeping with the Holy Writ of XML, they each have to start with `<spell>` and end with `</spell>`. Pretty much nothing in the spells will be magically given away to your adventurer unless it's tied to an [item](Item-Creation-Tutorial), [ability](Skill-Tutorial) or [monster](Monster-Tutorial), so look up those tutorials if needed.
 
 ## Magic Spell
 This is the Obvious Fireball spell from Promethean Magic:
@@ -71,7 +71,7 @@ Which isn't too obvious by itself. Let's take it one step at a time.
  <tr>
   <td rowspan="4">effect</td>
   <td>type="damage"</td>
-  <td>Effect is the most common tag in spells, being used for a variety of... effects. In this case, the effect is to deal direct damage to whatever it hits. More effects can be found on the <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Effects">Spell Effects</a> page.</td>
+  <td>Effect is the most common tag in spells, being used for a variety of... effects. In this case, the effect is to deal direct damage to whatever it hits. More effects can be found on the <a href="Spell-Effects">Spell Effects</a> page.</td>
  </tr>
  <tr>
   <td>blasting="4"</td>
@@ -213,7 +213,7 @@ This one is used as a monster ability (and sometimes triggered by being hit), so
  <tr>
   <td rowspan="2">targetHitEffectBuff</td>
   <td>percentage="10"</td>
-  <td rowspan="2">This was also mentioned in the <a href="https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Skill-Tutorial>Skill Tutorial</a>. In fact, any of the buffs present there should be usable. 'percentage' indicates the chance of triggering the spell given in 'name' to the target. In this case, a 10% chance to trigger Diggle Plague. Keep in mind that spells that haven't been declared yet in the XML file won't trigger, so it's suggested that you declare them beforehand.</td>
+  <td rowspan="2">This was also mentioned in the <a href="Skill-Tutorial>Skill Tutorial</a>. In fact, any of the buffs present there should be usable. 'percentage' indicates the chance of triggering the spell given in 'name' to the target. In this case, a 10% chance to trigger Diggle Plague. Keep in mind that spells that haven't been declared yet in the XML file won't trigger, so it's suggested that you declare them beforehand.</td>
  </tr>
  <tr>
   <td>name="Diggle Plague"</td>
@@ -224,7 +224,7 @@ This one is used as a monster ability (and sometimes triggered by being hit), so
 Spell mines are used for magical "traps" that lay waiting until an enemy steps on them, an Area of Effect spells that hits everything in a given radius, or both - traps that explode into a huge area when stepped on! Some of these effects are also achievable with templates, so pick your poison.
 
 ## Templates
-Spells with the type "template" will take in a predefined 'manual template' from the [manTemplates.xml](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Templates) file, triggering once for each marked square in the template. This is mainly used for 'spherical' and 'conical' spells in the original game, but nothing stops you from making insanely shaped spells.
+Spells with the type "template" will take in a predefined 'manual template' from the [manTemplates.xml](Templates) file, triggering once for each marked square in the template. This is mainly used for 'spherical' and 'conical' spells in the original game, but nothing stops you from making insanely shaped spells.
 ```
 <spell name="Dragon's Breath" type="template" templateID="30" anchored="1" icon="skills/spells/dragons_breath32.png" wand="1">
 	<requirements mp="10" savvyBonus="0.26" mincost="3" />
@@ -298,4 +298,4 @@ Spells usable by monsters typicalle have no mana cost or downtime, since monster
 </table>
 
 ## See Also:
-[Spell Effects](https://github.com/dredmor-com/dungeons-of-dredmor/wiki/Spell-Effects)
+[Spell Effects](Spell-Effects)
