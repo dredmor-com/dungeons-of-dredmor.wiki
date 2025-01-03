@@ -1,0 +1,1 @@
+For now, see this thread at community.gaslampgames.com: [Thread - Mod XML Validator](https://web.archive.org/web/20150227033714/http://community.gaslampgames.com/threads/mod-xml-validator.3390/)
