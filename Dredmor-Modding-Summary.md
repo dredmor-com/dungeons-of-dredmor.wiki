@@ -1,3 +1,0 @@
-Welcome to Dredmod.com, the Wiki for Dungeons of Dredmor Mod documentation. This Wiki is a constant work in progress, and needs the love and support of the mod community in order to stay as useful as possible. If you don't find the information that you need here but manage to sort it out anyway, please help us by adding your findings.
-
-This Wiki is organized into 3 major sections. [Tutorials](Tutorials) contains annotated examples of mods for rooms, skills and items. [Reference Material](Reference) contains lists of all the possible code that you can use to create unique spell effects items or scripted room systems, and [Mod Tools](Tools) contains information about standalone programs or modes within Dredmor that can help with creation of your own mods.
