@@ -19,6 +19,7 @@ Here are plenty of references on how others have modded the game and what's curr
 - [Enemy Types a.k.a Taxa](Enemy-Types-(Taxa))
 - [Templates](Templates)
 - [TweakDB](TweakDB)
+- [The mod.xml File](The-mod.xml-File)
 - [XML Sprite](XML-Spriting)
 
 **Game Mechanic Reference**
