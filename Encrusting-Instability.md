@@ -1,1 +1,0 @@
-Well, SOMEONE had to explain this thing eventually.
