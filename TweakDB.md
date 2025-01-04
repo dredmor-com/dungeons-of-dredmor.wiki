@@ -1,4 +1,3 @@
-# TweakDB.xml
 The TweakDB is where tweak information is stored. Tweak information is used for various balance-related features, notably including the different difficult levels.
 
 There do not appear to be any tweaks in the TweakDB which directly affect spells, skills, or other features commonly used in modding, outside of controlling the spawning of monsters and items (so, nothing that affects those things *after* they spawn).
