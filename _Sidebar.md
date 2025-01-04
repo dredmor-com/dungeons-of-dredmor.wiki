@@ -40,7 +40,6 @@
 	- Game Mechanic
 		- [Damage Types](Damage-Types)
 		- [Player Statistics](Player-Statistics)
-		- [Encrusting Instability](Encrusting-Instability)
 	- Lists
 		- [List of Monsters by Damage](List-of-Monsters-by-Damage)
 		- [List of Monsters by Stats](List-of-Monsters-by-Stats)
