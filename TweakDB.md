@@ -20,17 +20,6 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 
 | Name | Description | Value Type | Used in Difficulty Tags | Used in Base Tag |
 | ---- | ----------- | ---------- | ----------------------- | ---------------- |
-| bad dual wield penalty | ??? | fval | ☒ | ☒ |
-| bad weapon penalty | ??? | fval | ☒ | ☑ |
-| boss mob XP scaler | ??? | fval | ☒ | ☒ |
-| box muller std dev | ??? | fval | ☑ | ☒ |
-| monster HP global scale | ??? | fval | ☑ | ☒ |
-| monster additional HP per level | ??? | fval | ☑ | ☒ |
-| monster additional HP percent per level | ??? | fval | ☑ | ☒ |
-| named monster box muller | ??? | fval | ☑ | ☒ |
-| store buy price scaler | ??? | fval | ☑ | ☒ |
-| store sell price scaler | ??? | fval | ☑ | ☒ |
-| vending machine scale | ??? | fval | ☑ | ☒ |
 | additional horde size | ??? | ival | ☑ | ☒ |
 | additional monster grace period | ??? | ival | ☒ | ☑ |
 | additional named monster damage per level | ??? | ival | ☑ | ☒ |
@@ -43,6 +32,8 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 | armour roll max | ??? | ival | ☒ | ☑ |
 | armour roll min | ??? | ival | ☒ | ☑ |
 | artifact quality museum multiplier | ??? | ival | ☑ | ☑ |
+| bad dual wield penalty | ??? | fval | ☒ | ☒ |
+| bad weapon penalty | ??? | fval | ☒ | ☑ |
 | bbq chance | ??? | ival | ☒ | ☑ |
 | blocker number a | ??? | ival | ☒ | ☑ |
 | blocker number b | ??? | ival | ☒ | ☑ |
@@ -51,6 +42,8 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 | blood magic inc level 2 | ??? | ival | ☒ | ☑ |
 | blood magic inc level 3 | ??? | ival | ☒ | ☑ |
 | blood magic inc level 4 | ??? | ival | ☒ | ☒ |
+| boss mob XP scaler | ??? | fval | ☒ | ☒ |
+| box muller std dev | ??? | fval | ☑ | ☒ |
 | burn max | ??? | ival | ☒ | ☑ |
 | burn min | ??? | ival | ☒ | ☑ |
 | burn scale | ??? | ival | ☒ | ☒ |
@@ -81,10 +74,10 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 | lockpick roll max | ??? | ival | ☒ | ☑ |
 | lockpick roll min | ??? | ival | ☒ | ☑ |
 | lutefisk divider | ??? | ival | ☒ | ☑ |
-| max shops | ??? | ival | ☒ | ☑ |
-| max wizard graffitis | ??? | ival | ☒ | ☑ |
 | maximum additional treasures | ??? | ival | ☒ | ☒ |
 | maximum number of additional monsters | ??? | ival | ☑ | ☒ |
+| max shops | ??? | ival | ☒ | ☑ |
+| max wizard graffitis | ??? | ival | ☒ | ☑ |
 | midas scaler | ??? | ival | ☒ | ☑ |
 | minimum blockers | ??? | ival | ☒ | ☑ |
 | minimum food per level | ??? | ival | ☑ | ☒ |
@@ -92,7 +85,10 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 | minimum number of monsters in room | ??? | ival | ☑ | ☒ |
 | minimum number of treasures | ??? | ival | ☒ | ☑ |
 | miss ammo drop percent | ??? | ival | ☒ | ☑ |
+| monster additional HP percent per level | ??? | fval | ☑ | ☒ |
+| monster additional HP per level | ??? | fval | ☑ | ☒ |
 | monster boost chance | ??? | ival | ☑ | ☒ |
+| monster HP global scale | ??? | fval | ☑ | ☒ |
 | monster hurt anim time | ??? | ival | ☒ | ☑ |
 | monster level adder | ??? | ival | ☑ | ☒ |
 | monster level sneaking penalty | ??? | ival | ☑ | ☒ |
@@ -100,14 +96,15 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 | monsterspawnturns | ??? | ival | ☑ | ☒ |
 | mushroom roll max | ??? | ival | ☒ | ☑ |
 | mushroom roll min | ??? | ival | ☒ | ☑ |
+| named monster box muller | ??? | fval | ☑ | ☒ |
 | named monster chance | ??? | ival | ☑ | ☒ |
+| number of reagents per level | ??? | ival | ☒ | ☒ |
+| number of teleporters | ??? | ival | ☒ | ☒ |
 | num lutefisk statues | ??? | ival | ☒ | ☑ |
 | num quest statues | ??? | ival | ☒ | ☑ |
 | num shelves per level | ??? | ival | ☒ | ☒ |
-| num traps per level | ??? | ival | ☑ | ☒ |
-| number of reagents per level | ??? | ival | ☒ | ☒ |
-| number of teleporters | ??? | ival | ☒ | ☒ |
 | numstairs | ??? | ival | ☒ | ☒ |
+| num traps per level | ??? | ival | ☑ | ☒ |
 | percent chance a found recipe is encrusting | ??? | ival | ☒ | ☒ |
 | potion roll max | ??? | ival | ☒ | ☑ |
 | potion roll min | ??? | ival | ☒ | ☑ |
@@ -116,10 +113,13 @@ The following are the `tweak` types which exist in the `tweakDB`. As stated in t
 | small random food buff | ??? | ival | ☒ | ☑ |
 | small random food buff variation | ??? | ival | ☒ | ☑ |
 | spregenturns | ??? | ival | ☑ | ☒ |
+| store buy price scaler | ??? | fval | ☑ | ☒ |
+| store sell price scaler | ??? | fval | ☑ | ☒ |
 | tooltip border size | ??? | ival | ☒ | ☑ |
 | trap XP scale | ??? | ival | ☑ | ☒ |
 | treasure roll size | ??? | ival | ☒ | ☒ |
 | uberchest chance | ??? | ival | ☒ | ☑ |
+| vending machine scale | ??? | fval | ☑ | ☒ |
 | wand roll max | ??? | ival | ☒ | ☒ |
 | wand roll min | ??? | ival | ☒ | ☑ |
 | weapon roll max | ??? | ival | ☒ | ☑ |
