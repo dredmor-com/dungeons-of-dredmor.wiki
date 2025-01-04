@@ -18,7 +18,7 @@ Here are plenty of references on how others have modded the game and what's curr
 - [Spell Effects](Spell-Effects)
 - [Enemy Types a.k.a Taxa](Enemy-Types-(Taxa))
 - [Templates](Templates)
-- TweakDB (Not Done)
+- [TweakDB](TweakDB)
 - [XML Sprite](XML-Spriting)
 
 **Game Mechanic Reference**
