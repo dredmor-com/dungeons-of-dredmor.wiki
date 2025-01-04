@@ -25,7 +25,6 @@ Here are plenty of references on how others have modded the game and what's curr
 **Game Mechanic Reference**
 - [Damage Types](Damage-Types)
 - [Player Statistics](Player-Statistics)
-- [Encrusting Instability (Incomplete)](Encrusting-Instability)
 
 **Lists**
 - [List of Monsters by Damage](List-of-Monsters-by-Damage)
