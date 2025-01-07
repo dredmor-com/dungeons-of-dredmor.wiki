@@ -122,6 +122,18 @@ The skilltree's name, subtype, achievement and description are customizable with
   <td>Makes it so that the player can't eat food. Used in the Vampirism skill.</td>
   <td>noFood="1"</td>
  </tr>
+ <tr>
+  <td>veganism</td>
+  <td>boolean</td>
+  <td>Makes it so that the player can't eat meat. Used in the Killer Vegan skill.</td>
+  <td>veganism="1"</td>
+ </tr>
+ <tr>
+  <td>friendlyTaxa</td>
+  <td>string</td>
+  <td>Makes a specific taxa of enemy always friendly toward characters with this class. Used in the Killer Vegan skill.</td>
+  <td>friendlyTaxa="Animal"</td>
+ </tr>
 </table>
 
 NOTE: `<loadout type="weapon" subtype="apple" amount="1" always="1"/>` WILL ABSOLUTELY SPAWN A WEARABLE APPLE-WEAPON. TYPE DOESN'T HAVE TO BE WHAT IT'S ACTUALLY GOING TO SPAWN.
@@ -218,6 +230,18 @@ The `<ability>` tag is for actual skills. You can change the name and image, det
   <td>boolean</td>
   <td>Whether the player can rob one item from an unchecked store without being noticed.</td>
   <td>storetheft="1"</td>
+ </tr>
+ <tr>
+  <td>veganism</td>
+  <td>boolean</td>
+  <td>Makes it so that the player can't eat meat. Used in the Killer Vegan skill.</td>
+  <td>veganism="1"</td>
+ </tr>
+ <tr>
+  <td>friendlyTaxa</td>
+  <td>string</td>
+  <td>Makes a specific taxa of enemy always friendly toward characters with this ability. Used in the Killer Vegan skill.</td>
+  <td>friendlyTaxa="Animal"</td>
  </tr>
  <tr>
   <th align="center" colspan="4"><a href="Buffs#primary-buff">&lt;primarybuff&gt;</a></th>
