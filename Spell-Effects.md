@@ -126,6 +126,7 @@ Spell effects are effects of spell in the spellDB.xml file. A spell effect is ad
    <ul>
     <li><i>spell</i>: name of the spell to activate</li>
     <li><i>amount</i>: number of turns for dot to last</li>
+    <li><i>requireBuff</i>: boolean value, causes the dot to end if the buff in the same spell containing the dot effect ceases or is removed.</li>
    </ul>
   </td>
  </tr>
