@@ -82,6 +82,6 @@ The following keyboard commands are available in debug mode.
 </table>
 
 ## Debug Mouse Commands
-There's only one: In debug mode, if you click anywhere on the Minimal, you will teleport to the room you click on, even if that room hasn't been revealed yet.
+There's only one: In debug mode, if you click anywhere on the Minimap, you will teleport to the room you click on, even if that room hasn't been revealed yet.
 
 Special thanks to Aquaman, a.k.a. Tyler Spencer, for this info!
